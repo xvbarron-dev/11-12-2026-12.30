@@ -2,8 +2,7 @@
 
 ## Product intent & audience
 
-- Luxury hotel marketing website for **Sousse Pearl Marriott Resort & Spa** (Sousse, Tunisia), imported from GitHub into Bolt.
-- Guests/prospective visitors browsing rooms, amenities, hotel imagery; primary goals are room exploration and booking.
+- Luxury hotel marketing website for **Sousse Pearl Marriott Resort & Spa** (Sousse, Tunisia), intended for guests/prospective visitors browsing rooms, amenities, hotel imagery; primary goals are room exploration and booking.
 - Site is complete per owner; current work is enhancement-only (no rebuilds, preserve existing components, data, and authentic photography).
 
 ## Brand personality & voice
@@ -21,12 +20,13 @@
 
 ## Decisions, constraints & rationale
 
-- **Project files are missing in the workspace** (only placeholder README, empty package-lock.json); GitHub import did not complete. Assistant declined to rebuild from scratch per owner's enhancement-only rules and asked owner to re-import or re-supply files. All six tasks are pending until code exists.
+- **Source repository verified empty of site code.** Direct clone of `xvbarron-dev/11-12-2026-12.30` confirmed it contains only a README (repo name), empty package list, a settings file, and a Bolt notes/memory file — no pages, components, images, or booking code. Re-importing this repo cannot work; owner must supply the correct source.
+- Suggested recovery paths (given to owner): (1) identify the correct GitHub repo under `xvbarron-dev` containing the real file tree, (2) continue from the original Bolt project where version history/files live, or (3) paste key files into chat for manual placement. All six enhancement tasks remain blocked until real code exists.
 - Standing constraints once implemented: reuse existing components; no duplicate components/booking flows; one primary Book Now inside new glass panel (old standalone Explore Room + redundant Book Now to be removed); gallery syncs to selected room; calendar must integrate with real booking flow; never invent room specs, availability, or reviews — show only verified data; preserve authentic photos.
 
 ## Open questions & assumptions
 
-- Has the GitHub import been retried / project files restored? (Blocks all work.)
+- Which source actually holds the site: another GitHub repo, the original Bolt project, or local files? (Blocks all work; current repo confirmed empty.)
 - Availability: does real availability data exist for the booking system? (If not, availability claims must be omitted.)
 - Which rooms have multiple authentic photos; is genuine rating/review data available?
 - Verified room data coverage (size, view, bed config, capacity) — only display fields that exist in project data.
